@@ -10,9 +10,9 @@ def clean_diary(diary):
     movies["Watch Year"] = movies["Watched Date"].dt.year
     return movies.sort_values(["Watched Date", "Movie ID"])
 
-def rate_table(days, column):
-    """Calculate the percentage of days in each group with a movie log"""
-    table = days.groupby(column)["Logged"].agg(["count", "sum"])
-    table.columns = ["Days", "Days with movie"]
-    table["Percent"] = 100 * table["Days with movie"] / table["Days"]
+def rate_table(movies, column):
+    """Count films and calculate the percentage rated at least 4.5 stars."""
+    table = movies.groupby(column)["High rating"].agg(["count", "sum"])
+    table.columns = ["Films", "High ratings"]
+    table["Percent"] = 100 * table["High ratings"] / table["Films"]
     return table
