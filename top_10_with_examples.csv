@@ -1,0 +1,11 @@
+ID,Name,Year,Genres,Ratings average,Ratings count,Score,Favorite neighbors in diary
+2067,Doctor Zhivago,1965,"['Drama', 'Romance', 'War']",4.142857142857143,21,0.8666666666666667,"Casablanca, Dirty Dancing, Cinema Paradiso"
+3414,Love Is a Many-Splendored Thing,1955,"['Drama', 'Romance', 'War']",4.0,1,0.8666666666666667,"Casablanca, Dirty Dancing, Cinema Paradiso"
+5373,"Cranes Are Flying, The",1957,"['Drama', 'Romance', 'War']",4.0,1,0.8666666666666667,"Casablanca, Dirty Dancing, Cinema Paradiso"
+8197,Hiroshima Mon Amour,1959,"['Drama', 'Romance', 'War']",4.0,1,0.8666666666666667,"Casablanca, Dirty Dancing, Cinema Paradiso"
+4914,Breathless,1960,"['Crime', 'Drama', 'Romance']",3.9375,8,0.8666666666666667,"12 Angry Men, The Godfather, The Godfather Part II"
+2130,Atlantic City,1980,"['Crime', 'Drama', 'Romance']",3.6875,8,0.8666666666666667,"Scarface, Dog Day Afternoon, The Godfather Part II"
+2074,"Night Porter, The",1974,"['Crime', 'Drama', 'Romance']",3.6666666666666665,3,0.8666666666666667,"The Godfather Part II, Dog Day Afternoon, The Godfather"
+920,Gone with the Wind,1939,"['Drama', 'Romance', 'War']",3.6444444444444444,45,0.8666666666666667,"Casablanca, Dirty Dancing, Cinema Paradiso"
+4337,"Sand Pebbles, The",1966,"['Drama', 'Romance', 'War']",3.5,2,0.8666666666666667,"Casablanca, Dirty Dancing, Cinema Paradiso"
+5975,War and Peace,1956,"['Drama', 'Romance', 'War']",3.5,1,0.8666666666666667,"Casablanca, Dirty Dancing, Cinema Paradiso"
